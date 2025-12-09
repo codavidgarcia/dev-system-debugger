@@ -1,0 +1,48 @@
+{
+  "name": "devcontext",
+  "version": "1.0.0",
+  "description": "Your dev environment, decoded. CLI + Web UI for system context and diagnostics.",
+  "type": "module",
+  "bin": {
+    "devcontext": "./cli/index.js"
+  },
+  "files": [
+    "cli",
+    "dist"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cli": "node cli/index.js",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "debugging",
+    "system-info",
+    "diagnostics",
+    "context",
+    "devtools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "vite": "^5.0.8"
+  }
+}

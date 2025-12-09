@@ -1,0 +1,103 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "type": "bug",
+    "severity": "high",
+    "title": "Code completion not working in TypeScript files",
+    "description": "When I try to use Augment's code completion in .ts files, it doesn't show any suggestions. This started happening after the latest update.\n\nSteps to reproduce:\n1. Open a TypeScript file\n2. Start typing a function name\n3. Wait for suggestions\n4. No suggestions appear\n\nExpected: Augment should show code completion suggestions\nActual: No suggestions appear",
+    "context": {
+      "timestamp": "2025-11-22T10:30:00.000Z",
+      "sessionId": "session-1732272600000-abc123def",
+      "system": {
+        "platform": "darwin",
+        "platformVersion": "23.1.0",
+        "arch": "arm64",
+        "hostname": "MacBook-Pro.local",
+        "cpus": 10,
+        "totalMemory": "16.00 GB",
+        "freeMemory": "4.23 GB",
+        "uptime": "48.50 hours",
+        "nodeVersion": "v20.10.0"
+      },
+      "vscode": {
+        "version": "1.85.1",
+        "commit": "0ee08df0cf4527e40edc9aa28f4b5bd38bbff2b2",
+        "available": true
+      },
+      "augment": {
+        "installed": true,
+        "version": "2.1.0",
+        "name": "augment-vscode",
+        "extensionPath": "augment.augment-vscode-2.1.0"
+      },
+      "git": {
+        "available": true,
+        "branch": "feature/new-dashboard",
+        "commit": "a1b2c3d",
+        "fullCommit": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0",
+        "remote": "git@github.com:company/project.git"
+      },
+      "environment": {
+        "shell": "/bin/zsh",
+        "terminal": "vscode",
+        "locale": "en_US.UTF-8",
+        "timezone": "America/New_York",
+        "cwd": "/Users/developer/projects/my-app"
+      }
+    },
+    "screenshot": null,
+    "timestamp": "2025-11-22T10:30:00.000Z",
+    "created_at": "2025-11-22 10:30:00"
+  },
+  {
+    "id": "660e8400-e29b-41d4-a716-446655440001",
+    "type": "feature",
+    "severity": "medium",
+    "title": "Add support for custom code templates",
+    "description": "It would be great if Augment could support custom code templates that teams can share.\n\nUse case:\nOur team has specific patterns for API endpoints, React components, etc. It would be helpful to have Augment suggest these patterns automatically.",
+    "context": {
+      "timestamp": "2025-11-22T11:15:00.000Z",
+      "sessionId": "session-1732275300000-xyz789ghi",
+      "system": {
+        "platform": "darwin",
+        "platformVersion": "23.1.0",
+        "arch": "arm64",
+        "hostname": "MacBook-Pro.local",
+        "cpus": 10,
+        "totalMemory": "16.00 GB",
+        "freeMemory": "5.12 GB",
+        "uptime": "49.25 hours",
+        "nodeVersion": "v20.10.0"
+      },
+      "vscode": {
+        "version": "1.85.1",
+        "commit": "0ee08df0cf4527e40edc9aa28f4b5bd38bbff2b2",
+        "available": true
+      },
+      "augment": {
+        "installed": true,
+        "version": "2.1.0",
+        "name": "augment-vscode",
+        "extensionPath": "augment.augment-vscode-2.1.0"
+      },
+      "git": {
+        "available": true,
+        "branch": "main",
+        "commit": "b2c3d4e",
+        "fullCommit": "b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1",
+        "remote": "git@github.com:company/project.git"
+      },
+      "environment": {
+        "shell": "/bin/zsh",
+        "terminal": "vscode",
+        "locale": "en_US.UTF-8",
+        "timezone": "America/New_York",
+        "cwd": "/Users/developer/projects/my-app"
+      }
+    },
+    "screenshot": null,
+    "timestamp": "2025-11-22T11:15:00.000Z",
+    "created_at": "2025-11-22 11:15:00"
+  }
+]
+

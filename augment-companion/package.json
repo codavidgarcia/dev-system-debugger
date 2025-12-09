@@ -1,0 +1,83 @@
+{
+  "name": "augment-companion",
+  "displayName": "Augment Companion",
+  "description": "Performance monitoring, troubleshooting, and issue reporting for Augment Code",
+  "version": "0.1.0",
+  "publisher": "augment-companion",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "augmentCompanion.showDashboard",
+        "title": "Augment: Show Health Dashboard"
+      },
+      {
+        "command": "augmentCompanion.reportIssue",
+        "title": "Augment: Report Issue"
+      },
+      {
+        "command": "augmentCompanion.restartAugment",
+        "title": "Augment: Restart Extension"
+      },
+      {
+        "command": "augmentCompanion.clearCache",
+        "title": "Augment: Clear Cache"
+      },
+      {
+        "command": "augmentCompanion.resetConfig",
+        "title": "Augment: Reset Configuration"
+      },
+      {
+        "command": "augmentCompanion.checkNetwork",
+        "title": "Augment: Check Network Connection"
+      }
+    ],
+    "configuration": {
+      "title": "Augment Companion",
+      "properties": {
+        "augmentCompanion.performanceThreshold": {
+          "type": "number",
+          "default": 30000,
+          "description": "Alert when response time exceeds this value (in milliseconds)"
+        },
+        "augmentCompanion.enableNotifications": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show notifications for slow responses and errors"
+        },
+        "augmentCompanion.autoReportErrors": {
+          "type": "boolean",
+          "default": false,
+          "description": "Automatically generate issue reports when errors occur"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "^20.x",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.41.0",
+    "typescript": "^5.0.4"
+  },
+  "dependencies": {}
+}
+

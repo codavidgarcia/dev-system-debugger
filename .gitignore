@@ -1,0 +1,7 @@
+node_modules
+dist
+feedback.json
+.DS_Store
+.env
+.vscode
+
