@@ -54,6 +54,3 @@ Other flags: `--project`, `--yaml`, `--copy`, `--no-color`, `--quiet`, `--help`.
 - `POST /api/feedback` – save feedback + context (JSON body).
 - `GET /api/feedback` – list saved feedback.
 - `GET /api/feedback/export` – download all feedback as JSON.
-
-## Troubleshooting
-See `TROUBLESHOOTING.md` for common fixes (ports, dependencies, feedback storage).
